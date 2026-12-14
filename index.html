@@ -20,6 +20,7 @@ a{color:#1A1C1B;text-decoration:none}a:hover{color:#2E5E57}
 <style>
 img{max-width:100%}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 @media (max-width: 640px){
 h1{font-size:46px !important}
 h2{font-size:30px !important}
@@ -41,20 +42,21 @@ header,section,main,footer{padding-left:24px !important;padding-right:24px !impo
 </nav>
 </header>
 
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 80px 40px 104px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0">
-<p style="margin: 0 0 28px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #5C615F">Postdoctoral Research Associate · Cornell University</p>
-<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 76px; line-height: 1.04; letter-spacing: -0.02em">Human-Natural Systems in a <span style="color: rgb(46, 94, 87)"><i>Changing Climate</i></span></h1>
-<p style="margin: 36px 0 0; max-width: 580px; font-size: 19px; line-height: 1.65; color: #3A3F3D">My research focuses on increasing the resilience of water resources systems under a changing climate. I integrate hydrology, dendrochronology, atmospheric science, systems analysis, and machine learning/AI to characterize hydroclimate hazards in the U.S. and internationally, identify vulnerabilities to critical infrastructure and natural systems, and develop strategies to mitigate risk and build resilience. I enjoy collaborating across large interdisciplinary projects and working with researchers and communities to translate scientific insights into practical tools and approaches for managing water systems.</p>
-<div style="margin-top: 44px; display: flex; flex-wrap: wrap; gap: 14px">
+<section id="top" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 72px 40px 112px">
+<img src="assets/red-cedar-relief-print.png" alt="" aria-hidden="true" style="position: absolute; top: 10px; right: -160px; width: 720px; height: auto; opacity: 0.09; pointer-events: none; display: block">
+<div style="position: relative">
+<p style="margin: 0 0 20px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #5C615F">Postdoctoral Research Associate · Cornell University</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 36px; align-items: center">
+<img src="assets/portrait.jpg" alt="Portrait of Rohini S. Gupta" style="width: 168px; height: 168px; border-radius: 50%; object-fit: cover; object-position: 50% 50%; display: block; flex: 0 0 auto; border: 6px solid #F7F5F0; box-shadow: 0 12px 32px rgba(26, 28, 27, 0.14)">
+<h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 92px; line-height: 1; letter-spacing: -0.025em">Rohini S. Gupta</h1>
+</div>
+<p style="margin: 36px 0 0; max-width: 820px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 40px; line-height: 1.2">Human-Natural Systems in a <span style="color: #2E5E57"><i>Changing Climate</i></span></p>
+<p style="margin: 32px 0 0; max-width: 580px; font-size: 19px; line-height: 1.65; color: #3A3F3D">My research focuses on increasing the resilience of water resources systems under a changing climate. I integrate hydrology, dendrochronology, atmospheric science, systems analysis, and machine learning/AI to characterize hydroclimate hazards in the U.S. and internationally, identify vulnerabilities to critical infrastructure and natural systems, and develop strategies to mitigate risk and build resilience. I enjoy collaborating across large interdisciplinary projects and working with researchers and communities to translate scientific insights into practical tools and approaches for managing water systems.</p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px">
 <a href="#research" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #1A1C1B; color: #F7F5F0; border-radius: 999px; font-size: 15px; font-weight: 500">Learn More</a>
 <a href="assets/Gupta_CV_2026.pdf" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 1px solid #1A1C1B; border-radius: 999px; font-size: 15px; font-weight: 500">Download CV</a>
 </div>
 </div>
-<figure style="flex: 1 1 340px; margin: 0; display: flex; flex-direction: column; align-items: center">
-<img src="assets/red-cedar-relief-print.png" alt="Relief print of a red cedar cross-section showing its growth rings" style="width: 100%; max-width: 420px; height: auto; display: block">
-<figcaption style="margin-top: 20px; width: 100%; max-width: 420px; display: flex; justify-content: space-between; gap: 16px; font-size: 13px; color: #5C615F; border-top: 1px solid #D9D5CC; padding-top: 12px"><span><em style="font-family: Fraunces, Georgia, serif; font-size: 15px; color: #1A1C1B">Red Cedar</em> · relief print</span><span>Horseheads, NY · 2024</span></figcaption>
-</figure>
 </section>
 
 <section aria-label="Highlights" style="border-top: 1px solid #D9D5CC; border-bottom: 1px solid #D9D5CC">
@@ -188,13 +190,13 @@ header,section,main,footer{padding-left:24px !important;padding-right:24px !impo
 <li style="display: flex; gap: 20px; padding: 14px 0; border-bottom: 1px solid #D9D5CC"><span style="flex: 0 0 48px; color: #5C615F">2022</span><span>Lamont-Doherty Earth Observatory</span></li>
 <li style="display: flex; gap: 20px; padding: 14px 0; border-bottom: 1px solid #D9D5CC"><span style="flex: 0 0 48px; color: #5C615F">2022</span><span>Pacific Northwest National Laboratory</span></li>
 </ul>
-<p style="margin: 18px 0 0; font-size: 14px; color: #5C615F">Plus more than 30 conference presentations at AGU, EGU, ASCE and others.</p>
+<p style="margin: 18px 0 0; font-size: 14px; color: #5C615F">Plus more than 30 conference presentations at AGU, EWRI and others.</p>
 </div>
 <div>
 <h2 style="margin: 0 0 24px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 30px">Teaching &amp; Service</h2>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #1A1C1B; font-size: 15px">
-<li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">Organizer and instructor in Indigenous and Western mapping methodologies, Six Nations of the Grand River Summer Institute (2026)</li>
-<li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">Guest lecturer in environmental statistics, decision analysis and systems engineering</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">Six Nations of the Grand River Summer Institute (2026): Organizer and instructor for Indigenous and Western mapping methodologies</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">Classes: Environmental Statistics, Decision Analysis, Multi-Objective Systems Under Uncertainty</li>
 
 <li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">AGU Fall Meeting session co-convener&nbsp;</li>
 <li style="padding: 14px 0; border-bottom: 1px solid #D9D5CC">50+ posts on the <a class="lnk" href="https://waterprogramming.wpcomstaging.com/">Water Programming blog</a></li>
@@ -203,7 +205,7 @@ header,section,main,footer{padding-left:24px !important;padding-right:24px !impo
 </section>
 
 <section id="about" style="max-width: 1200px; margin: 0 auto; padding: 128px 40px 0; display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-<img alt="Portrait of Rohini S. Gupta" style="flex: 0 0 280px; width: 280px; aspect-ratio: 4 / 5; display: block; min-width: 0; object-fit: cover; object-position: 45.8015% 50%" src="assets/portrait.jpg">
+<figure style="flex: 0 0 280px; width: 280px; margin: 0"><div style="width: 100%; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><img src="assets/red-cedar-relief-print.png" alt="Red Cedar relief print of a tree cross-section" style="width: 100%; height: auto; display: block"></div><figcaption style="margin-top: 12px; font-size: 13px; color: #5C615F"><em style="font-family: Fraunces, Georgia, serif; font-size: 15px; color: #1A1C1B">Red Cedar</em> · relief print, Horseheads, NY, 2024</figcaption></figure>
 <div style="flex: 999 1 420px; min-width: 0">
 <h2 style="margin: 0 0 24px; font-family: Fraunces, Georgia, serif; font-weight: 300; font-size: 44px; letter-spacing: -0.01em">About</h2>
 <p style="margin: 0 0 18px; max-width: 660px; font-size: 17px; color: #3A3F3D">Rohini Singh Gupta is a postdoctoral research associate in Cornell University’s Department of Biological and Environmental Engineering, where she works with Scott Steinschneider to advance water resources planning and management in the Great Lakes region. She earned her Ph.D. at Cornell under the supervision of Patrick Reed.</p>
